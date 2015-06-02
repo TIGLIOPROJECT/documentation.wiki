@@ -1,0 +1,27 @@
+Entering and Exporting EpiDoc XML in AIO
+* AIO will enter EpiDoc text, possibly with Leiden+ via its interface for data entry 
+* AIO will expose/export this text into a full valid EpiDoc file with metadata for Perseids and IDEs. 
+* New and edited translations will then be approved by an AIO board in Perseids and be submitted to EAGLE mediawiki and sent back to AIO (which might or not accept eventual changes)
+    * may require a change to EAGLE/Perseids integration -- Perseids currently transforms EpiDoc to plain text before sending to EAGLE. Maybe push this transform to EAGLE instead? Or include include to XML from Perseids
+
+Identifiers
+  * CTS URNs for inscriptions?
+    * e.g. scheme we use for EAGLE is urn:cts:pdlepi:eagle.tm12345.perseids-translation-1
+      * urn:cts:namespace:textgroup.work.version
+      * we use project for textgroup
+    * Don't have TM IDs for all the inscriptions
+      * but could use IDES ids
+      * If we use IDES ids should use for all, not both TM and IDES
+      * may come up with a CTS URN syntax for IDES
+      * would need to decide on whether we wanted to switch all EAGLE/Perseids integration to IDES urns or stick with the TM Identifier for the non AIO
+      * one output might be a recommendation for other projects on how to use CTS URNs for integration
+   
+  * CITE URNs for images?
+    * CITE collections provide the advantage of being able to CITE down to the ROI 
+    * HTTP URIs have mechanisms for this too
+    * so if we support both, we would need to handle multiple ROI systems?
+
+
+Resolver
+  * IDES provides this
+    * but doesn't currently support CTS or CITE Urns
