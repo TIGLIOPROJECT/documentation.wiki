@@ -15,6 +15,7 @@ Identifiers
       * may come up with a CTS URN syntax for IDES
       * would need to decide on whether we wanted to switch all EAGLE/Perseids integration to IDES urns or stick with the TM Identifier for the non AIO
       * one output might be a recommendation for other projects on how to use CTS URNs for integration
+      * need a recommendation decided upon for this project before July 22 meeting (Hugh and Bridget)
    
   * CITE URNs for images?
     * CITE collections provide the advantage of being able to CITE down to the ROI 
