@@ -1,13 +1,24 @@
 ## text parts
-###AIO conversion:
+####AIO conversion
 decisions might be made on the basis of italicized text 
 some italicized text is External apparatus or a distinct concept?
 
-### EpiDoc
+#### EpiDoc
 translation should follow the same structure of the text and therefore similar guidelines.
+`@xml:id` could be used to identify corresponding parts of text, translation, apparatus criticus, translation apparatus. 
 
 ## Linebreaks
 Although there are `<lb>` in many translations, it is not advisable to use them into a translation. Also for verse texts the translation might choose a different and more adequate meter and thus use more or less lines than the original text becoming a deceiving way to connect text and translation. only div should be reliable ways to point to logical parts of the text.
 could be used for mapping purposes only but tends to be a formatting requirement rather than markup
 
+## alternative restorations and consequently alternative translations
+should be marked up in the same way in the text and in the translation
+example: [in]side or [out]side
+should be 
+`<supplied reason="lost"><app><lem>in</lem><rdg>out</rdg></app></supplied>side`
+when no priority can be give, no lem should be used, but just rdg
+
+## alternative translations of a clear word or phrase in the text
+example: inside or outside 
+`<choice><seg>inside</seg><seg>outside</seg></choice>`
 
