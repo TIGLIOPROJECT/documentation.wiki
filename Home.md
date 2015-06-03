@@ -6,3 +6,4 @@ What we will do
 * recommendation on how to mark up translations for the EpiDoc guidelines
 * recommendations on schemes for identifying translations and images of inscriptions based on tm ids and ides ids
 
+
