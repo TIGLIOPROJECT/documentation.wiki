@@ -30,3 +30,6 @@ any gaps should always be indicated just by `<gap/>`
 
 ## people and place
 This should be in separate annotations. Perseids has already tools to do so. There is no problem nevertheless to add ids when only the translation is available online.
+
+## translitterated text
+`<term target='hokratistos' xml:lang='la'>vir egregius</term>`
