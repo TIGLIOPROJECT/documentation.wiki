@@ -18,7 +18,7 @@ See also https://docs.google.com/document/d/1wpEiRcUIdAbl3xL37iJnmqdGCoRD0l640gQ
       * but could use IDES ids
       * If we use IDES ids should use for all, not both TM and IDES
       * may come up with a CTS URN syntax for IDES
-      * would need to decide on whether we wanted to switch all EAGLE/Perseids integration to IDES urns or stick with the TM Identifier for the non AIO
+      * for EAGLE/Perseids integration we will possibly stick with the TM Identifier for those inscriptions which have one. might use IDEs identifier for those who don't have a TM id?
       * one output might be a recommendation for other projects on how to use CTS URNs for integration
       * need a recommendation decided upon for this project before July 22 meeting (Hugh and Bridget)
    
@@ -32,3 +32,7 @@ See also https://docs.google.com/document/d/1wpEiRcUIdAbl3xL37iJnmqdGCoRD0l640gQ
 Resolver
   * IDES provides this
     * but doesn't currently support CTS or CITE Urns
+which means that asking for IG I3 3 one gets phi ids, seg, claros, etc.
+
+is it confusing to have alternative IDEs or TM ids? 
+
