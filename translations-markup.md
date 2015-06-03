@@ -22,3 +22,10 @@ when no priority can be give, no lem should be used, but just rdg
 example: inside or outside 
 `<choice><seg>inside</seg><seg>outside</seg></choice>`
 
+## restored text in translation
+should always be indicated. projects might decide as AIO not to indicate some types of certain restoration, but are encouraged to mark it up and visualize it according to their needs.
+
+## gaps
+any gaps should always be indicated just by `<gap/>`
+
+## 
