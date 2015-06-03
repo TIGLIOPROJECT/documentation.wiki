@@ -2,6 +2,7 @@
 * AIO will enter EpiDoc text, possibly with Leiden+ via its interface for data entry 
     * would be nice for this to be a standalone tool that can be reused
       * this will be a service which then people can just add. for example could be added to wikibase.
+      * this will include the possibility to link annotations as in [Recogito](http://pelagios.org/recogito/?collection=greek+tradition), [GapVis](http://www.perseids.org/sites/joth/#book/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1), [pundit](thepund.it)
     * e.g. we would like a Leiden+ input form for creating a new transcription/translation that can post to Perseids (see example client-side apps at https://github.com/PerseusDL/perseids-client-apps)
 * AIO will expose/export this text into a full valid EpiDoc file with metadata for Perseids and IDEs. 
 * New and edited translations will then be approved by an AIO board in Perseids and be submitted to EAGLE mediawiki and sent back to AIO (which might or not accept eventual changes)
@@ -38,4 +39,3 @@ Resolver
 which means that asking for IG I3 3 one gets phi ids, seg, claros, etc.
 
 is it confusing to have alternative IDEs or TM ids? 
-
