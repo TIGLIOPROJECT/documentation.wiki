@@ -1,5 +1,3 @@
-See also https://docs.google.com/document/d/1wpEiRcUIdAbl3xL37iJnmqdGCoRD0l640gQ1tfnfuDE/edit
-
 ## Entering and Exporting EpiDoc XML in AIO
 * AIO will enter EpiDoc text, possibly with Leiden+ via its interface for data entry 
     * would be nice for this to be a standalone tool that can be reused
