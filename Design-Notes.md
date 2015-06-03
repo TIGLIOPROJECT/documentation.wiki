@@ -17,6 +17,10 @@
       * If we use IDES ids should use for all, not both TM and IDES
       * may come up with a CTS URN syntax for IDES
       * for EAGLE/Perseids integration we will possibly stick with the TM Identifier for those inscriptions which have one. might use IDEs identifier for those who don't have a TM id?
+         * the possibility to add new translation also for texts which do not have a tm id via perseids is very tempting.
+            * are there ides ids for the eagle texts?
+            * do we need to enter them in the eagle wikibase? (I guess yes, as for TM ids now)
+            * how does it work when eventually there are both a TMid and an IDEs?
       * one output might be a recommendation for other projects on how to use CTS URNs for integration
       * need a recommendation decided upon for this project before July 22 meeting (Hugh and Bridget)
    
