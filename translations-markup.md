@@ -37,7 +37,7 @@ This should be in separate annotations. Perseids has already tools to do so. The
 
 ## translitterated text
 `<term target='hokratistos' xml:lang='la'>vir egregius</term>`
-not in Leiden+
+L+: `<vir egregius~la=hokratistos>`
 
 ## Rubrics and notes
 `<note>Top right sideways</note>`
