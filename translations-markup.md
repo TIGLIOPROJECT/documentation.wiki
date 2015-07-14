@@ -1,4 +1,6 @@
 ## text parts
+refernce for Leiden + : http://papyri.info/editor/documentation?docotype=translation
+
 ####AIO conversion
 decisions might be made on the basis of italicized text 
 some italicized text is External apparatus or a distinct concept?
