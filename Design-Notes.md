@@ -39,3 +39,8 @@ Resolver
 which means that asking for IG I3 3 one gets phi ids, seg, claros, etc.
 
 is it confusing to have alternative IDEs or TM ids? 
+
+
+It is currently possible to get the texts stored in the EAGLE project backend via the API calling the TM number.
+`http://search.eagle.research-infrastructures.eu/solr/EMF-index-cleaned/select?q=entitytype:documental AND tmid:"199995"`
+this will return the data including the text as printed, in html, in EpiDoc. 
