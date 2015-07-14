@@ -7,6 +7,10 @@ some italicized text is External apparatus or a distinct concept?
 translation should follow the same structure of the text and therefore similar guidelines.
 `@xml:id` could be used to identify corresponding parts of text, translation, apparatus criticus, translation apparatus. 
 
+`<div xml:lang="en" type="translation" xml:space="preserve"><div n="r" type="textpart"><p>text</p></div></div>`
+L+: `<T=.en<D=.r <=text=>=D>=T>`
+
+
 ## Linebreaks
 Although there are `<lb>` (L+: `1.`) in many translations, it is not advisable to use them into a translation. Also for verse texts the translation might choose a different and more adequate meter and thus use more or less lines than the original text becoming a deceiving way to connect text and translation. only div should be reliable ways to point to logical parts of the text.
 could be used for mapping purposes only but tends to be a formatting requirement rather than markup
