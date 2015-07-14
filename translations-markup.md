@@ -7,8 +7,8 @@ some italicized text is External apparatus or a distinct concept?
 translation should follow the same structure of the text and therefore similar guidelines.
 `@xml:id` could be used to identify corresponding parts of text, translation, apparatus criticus, translation apparatus. 
 
-`<div xml:lang="en" type="translation" xml:space="preserve"><div n="r" type="textpart"><p>text</p></div></div>`
-L+: `<T=.en<D=.r <=text=>=D>=T>`
+`<div xml:lang="en" type="translation" xml:space="preserve"><div n="a" type="textpart"><p>text</p></div></div>`
+L+: `<T=.en<D=.a <=text=>=D>=T>`
 
 
 ## Linebreaks
