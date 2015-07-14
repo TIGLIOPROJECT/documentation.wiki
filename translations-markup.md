@@ -30,7 +30,7 @@ should always be indicated. projects might decide as AIO not to indicate some ty
 
 ## gaps
 any gaps should always be indicated just by `<gap/>`
-L+: `[.?]`
+L+: `[...]`
 
 ## people and place
 This should be in separate annotations. Perseids has already tools to do so. There is no problem nevertheless to add ids when only the translation is available online.
@@ -38,3 +38,7 @@ This should be in separate annotations. Perseids has already tools to do so. The
 ## translitterated text
 `<term target='hokratistos' xml:lang='la'>vir egregius</term>`
 not in Leiden+
+
+## Rubrics and notes
+`<note>Top right sideways</note>`
+L+: `/*Top right sideways*/`
