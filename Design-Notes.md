@@ -1,13 +1,17 @@
-## Entering and Exporting EpiDoc XML in AIO
+## Original Design Notes
 * AIO will enter EpiDoc text, possibly with Leiden+ via its interface for data entry 
     * would be nice for this to be a standalone tool that can be reused
       * this will be a service which then people can just add. for example could be added to wikibase.
       * this will include the possibility to link annotations as in [Recogito](http://pelagios.org/recogito/?collection=greek+tradition), [GapVis](http://www.perseids.org/sites/joth/#book/urn:cts:pdlrefwk:viaf88890045.003.perseus-eng1), [pundit](thepund.it)
     * e.g. we would like a Leiden+ input form for creating a new transcription/translation that can post to Perseids (see example client-side apps at https://github.com/PerseusDL/perseids-client-apps)
 * AIO will expose/export this text into a full valid EpiDoc file with metadata for Perseids and IDEs. 
-* New and edited translations will then be approved by an AIO board in Perseids and be submitted to EAGLE mediawiki and sent back to AIO (which might or not accept eventual changes)
+* New and edited translations will then be approved by the AIO board in Perseids and be submitted to EAGLE mediawiki and sent back to AIO (which might or not accept eventual changes)
     * may require a change to EAGLE/Perseids integration -- Perseids currently transforms EpiDoc to plain text before sending to EAGLE. Maybe push this transform to EAGLE instead? Or include include to XML from Perseids
 * For reference: [Current Eagle/Perseids Workflow](https://www.gliffy.com/go/publish/5738236)
+
+## Refined design
+
+* ![](http://www.gliffy.com/go/publish/image/8581889/L.png)
 
 ## Identifiers
   * CTS URNs for inscriptions?
