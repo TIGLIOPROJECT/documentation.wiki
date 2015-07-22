@@ -21,13 +21,13 @@ could be used for mapping purposes only but tends to be a formatting requirement
 should be marked up in the same way in the text and in the translation
 example: [in]side or [out]side
 should be 
-`<supplied reason="lost"><app type="alternative"><lem>in</lem><rdg>out</rdg></app></supplied>side`
+`<supplied reason="lost"><choice><seg>in</seg><seg>out</seg></choice></supplied>side`
 L+: `[<:in|alt|out:>]side`
 when no priority can be give, no lem should be used, but just rdg
 
 ## alternative translations of a clear word or phrase in the text
 example: inside or outside 
-`<choice><rdg>inside</rdg><rdg>outside</rdg></choice>`
+`<choice><seg>inside</seg><seg>outside</seg></choice>`
 L+: `<:inside|alt|outside:> ` **ok?**
 
 
