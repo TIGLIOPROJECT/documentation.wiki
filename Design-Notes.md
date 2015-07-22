@@ -11,7 +11,10 @@
 
 ## Refined design
 
-* ![](http://www.gliffy.com/go/publish/image/8581889/L.png)
+![](http://www.gliffy.com/go/publish/image/8581889/L.png)
+
+### Alternatives/Nice to have
+Option 1: immediate response on create_from_agent request, with ability to notify asynchronously if it fails
 
 ## Identifiers
   * CTS URNs for inscriptions?
