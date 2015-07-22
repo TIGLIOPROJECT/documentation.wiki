@@ -21,7 +21,7 @@ could be used for mapping purposes only but tends to be a formatting requirement
 should be marked up in the same way in the text and in the translation
 example: [in]side or [out]side
 should be 
-`<supplied reason="lost"><app><lem>in</lem><rdg>out</rdg></app></supplied>side`
+`<supplied reason="lost"><app type="alternative"><lem>in</lem><rdg>out</rdg></app></supplied>side`
 L+: `[<:in|alt|out:>]side`
 when no priority can be give, no lem should be used, but just rdg
 
