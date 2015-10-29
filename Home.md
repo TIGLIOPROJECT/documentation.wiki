@@ -10,3 +10,5 @@ What we will do
 [general workflow notes](https://github.com/TIGLIOPROJECT/documentation/wiki/Workflow-Notes)
 
 
+AIO/Perseids/Eagle Sequence
+![](http://www.gliffy.com/go/publish/image/8581889/L.png)
